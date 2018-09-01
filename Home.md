@@ -1,3 +1,3 @@
 Welcome to the MinecraftBattleRoyale wiki!
 
-Here you will be able to find contribution and DLC creation guidelines.
+Here you can find the DLC creation guidelines. Contribution guidelines will also be available soon.
